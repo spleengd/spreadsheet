@@ -118,9 +118,9 @@ const EVENEMENTS = [
 //  date  : AAAA-MM-JJ (optionnel) · notes : petit texte (optionnel)
 // ---------------------------------------------------------------------
 const MINIAS = [
-  { titre: "Cognition", pour: "Spleen_w", image: "minias/cog.png", video: "https://youtu.be/gBZMadeCTBw?si=bczzNqnO_Jfg3dgv", date: "2026-09-10", notes: "" },
-  { titre: "Climax", pour: "Personne", image: "minias/climax.png", video: "", date: "2026-09-07", notes: "pour mentrainer" },
-  { titre: "Ordinary", pour: "VFeesty", image: "minias/ordinary.png", video: "https://youtu.be/mgmIphUyzbc?si=AEYVTAm_d75qV_8W", date: "2026-05-08", notes: "" },
+  { titre: "Cognition", pour: "Spleen_w", image: "minias/cog.png", video: "https://youtu.be/gBZMadeCTBw?si=bczzNqnO_Jfg3dgv", date: "2026-10-09", notes: "" },
+  { titre: "Climax", pour: "Personne", image: "minias/climax.png", video: "", date: "2026-07-09", notes: "pour mentrainer" },
+  { titre: "Ordinary", pour: "VFeesty", image: "minias/ordinary.png", video: "https://youtu.be/mgmIphUyzbc?si=AEYVTAm_d75qV_8W", date: "2026-08-05", notes: "" },
   // { titre: "Beat de Cognition", pour: "Spleen_w", image: "minias/cognition.png", video: "https://youtu.be/XXXXXXXXXXX", date: "2026-10-12", notes: "" },
 ];
 
